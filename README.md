@@ -14,7 +14,7 @@ A partir das análises, são geradas **visualizações intuitivas** que ajudam a
 ## 🧩 Tecnologias utilizadas
 - **Python**
 - **Bibliotecas:** scikit-learn, pandas, numpy, matplotlib  
-- **Modelos e APIs:** Hugging Face, BERTopic, Genius API  
+- **Modelos e APIs:** Hugging Face
 - **Versionamento:** GitHub  
 
 ## 🚀 Plano de desenvolvimento
