@@ -6,5 +6,4 @@ matplotlib
 seaborn
 wordcloud
 scikit-learn
-torch
-transformers
+# torch
